@@ -1,6 +1,6 @@
 {
   "name": "muse-electron",
-  "version": "0.1.0",
+  "version": "0.3.0",
   "description": "Cross-platform Electron desktop client for Muse — the personal AI assistant by Meta",
   "main": "dist/main/index.js",
   "scripts": {
